@@ -23,8 +23,8 @@ export function PageHero({
       <Container className="relative">
         {crumbs ? <Breadcrumbs items={crumbs} /> : null}
         {eyebrow ? (
-          <p className="mb-4 inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f0c56a]">
-            <span className="h-px w-6 bg-[#f0c56a]" aria-hidden />
+          <p className="mb-4 inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f6d48a]">
+            <span className="h-px w-6 bg-[#f6d48a]" aria-hidden />
             {eyebrow}
           </p>
         ) : null}
@@ -32,7 +32,7 @@ export function PageHero({
           {title}
         </h1>
         {description ? (
-          <p className="mt-6 max-w-2xl text-base leading-7 text-white/80 sm:text-lg">{description}</p>
+          <p className="mt-6 max-w-2xl text-base leading-7 text-white sm:text-lg">{description}</p>
         ) : null}
         {primaryCta || secondaryCta ? (
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -51,7 +51,7 @@ export function PageHero({
                 href={secondaryCta.href}
                 variant="secondary"
                 size="lg"
-                className="w-full justify-center border-white/35 bg-transparent text-white hover:border-white/55 hover:bg-white/10 hover:text-white sm:w-auto"
+                className="w-full justify-center border-white bg-white/10 text-white hover:border-white hover:bg-white/20 hover:text-white sm:w-auto"
               >
                 {secondaryCta.label}
               </ButtonLink>

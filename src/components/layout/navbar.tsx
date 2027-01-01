@@ -90,7 +90,7 @@ export function Navbar() {
                   href={item.href}
                   className={cn(
                     "relative inline-flex whitespace-nowrap rounded-md px-2 py-2 text-[13px] font-medium tracking-tight transition-colors 2xl:px-2.5",
-                    active ? "text-white" : "text-white/75 hover:text-white",
+                    active ? "text-white" : "text-white hover:text-white",
                   )}
                   aria-expanded={hasMega ? openMega === item.mega : undefined}
                 >

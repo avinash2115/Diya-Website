@@ -63,14 +63,14 @@ export function HomeHero() {
       <div className="bg-grid-light pointer-events-none absolute inset-0 opacity-70" />
       <Container className="relative grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-6">
-          <p className="inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f0c56a]">
-            <span className="h-px w-6 bg-[#f0c56a]" aria-hidden />
+          <p className="inline-flex items-center gap-2.5 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#f6d48a]">
+            <span className="h-px w-6 bg-[#f6d48a]" aria-hidden />
             Software, data, cloud, AI, and industrial systems
           </p>
           <h1 className="mt-5 max-w-xl text-balance font-display text-4xl font-semibold tracking-tight text-white sm:text-5xl xl:text-[3.4rem] xl:leading-[1.08]">
             Build software that your team can run.
           </h1>
-          <p className="mt-6 max-w-xl text-base leading-7 text-white/80 sm:text-lg">
+          <p className="mt-6 max-w-xl text-base leading-7 text-white sm:text-lg">
             Diya Softac designs, builds, and supports software, data, cloud, AI,
             and industrial systems — from the first plan through launch and
             day-to-day operations.
@@ -88,7 +88,7 @@ export function HomeHero() {
               href="/services"
               variant="secondary"
               size="lg"
-              className="w-full justify-center border-white/35 bg-transparent text-white hover:border-white/55 hover:bg-white/10 hover:text-white sm:w-auto"
+              className="w-full justify-center border-white bg-white/10 text-white hover:border-white hover:bg-white/20 hover:text-white sm:w-auto"
             >
               Explore Our Services
             </ButtonLink>
